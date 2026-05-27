@@ -1,0 +1,139 @@
+.footer {
+    margin-top: auto;
+    padding: 30px 112px 17px;
+    color: #ffffff;
+    background-color: #18003e;
+    border-radius: 24px 24px 0 0;
+}
+
+.footerInner {
+    max-width: 1220px;
+    margin: 0 auto;
+}
+
+.content {
+    padding-bottom: 35px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.brand {
+    display: block;
+    width: 103px;
+    height: auto;
+    margin-bottom: 30px;
+}
+
+.tagline {
+    margin: 0 0 16px;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.35;
+}
+
+.description {
+    max-width: 1110px;
+    margin: 0;
+    color: #8C8C8C;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+.bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    padding-top: 22px;
+}
+
+.legal {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    color: #8C8C8C;
+}
+
+.copyright {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+.docsLink {
+    color: inherit;
+    font-size: 16px;
+    line-height: 1.4;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.docsLink:hover {
+    color: #ffffff;
+}
+
+.socials {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.socialText {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+.socialList {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.socialLink {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    transition:
+        transform 0.2s ease,
+        opacity 0.2s ease;
+}
+
+.socialLink:hover {
+    transform: translateY(-2px);
+}
+
+.socialLink:focus-visible {
+    outline: 3px solid rgba(255, 255, 255, 0.35);
+    outline-offset: 3px;
+}
+
+.socialLink img {
+    display: block;
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+@media (max-width: 900px) {
+    .footer {
+        padding: 28px 24px 18px;
+    }
+
+    .brand {
+        margin-bottom: 28px;
+    }
+
+    .bottom,
+    .socials {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

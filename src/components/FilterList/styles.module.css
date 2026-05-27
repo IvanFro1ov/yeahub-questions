@@ -1,0 +1,42 @@
+.filterList {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.message {
+    margin: 0;
+    font-size: 14px;
+    color: #555555;
+}
+
+.title {
+    margin: 0;
+
+    font-size: 16px;
+    line-height: 1.3;
+    font-weight: 400;
+
+    color: #555555;
+}
+
+.list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.showAllButton {
+    width: fit-content;
+    padding: 0;
+
+    border: none;
+    background: transparent;
+
+    font: inherit;
+    font-size: 16px;
+    color: #6c3df4;
+    text-decoration: underline;
+
+    cursor: pointer;
+}

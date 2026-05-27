@@ -1,0 +1,291 @@
+.questionCard {
+    width: 100%;
+    padding: 30px;
+    box-sizing: border-box;
+
+    background: #ffffff;
+    box-shadow: 0 4px 10px 0 #6A63761A;
+    border-radius: 8px;
+
+
+    color: #262626;
+}
+
+.questionCardClosed {
+    padding: 18px 24px;
+}
+
+.questionCardHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.questionCardContent {
+    margin-top: 24px;
+}
+
+.questionCardTitleWrap {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.questionCardDot {
+    width: 9px;
+    height: 9px;
+    flex: 0 0 auto;
+
+    background: #5b3df5;
+    border-radius: 50%;
+}
+
+.questionCardTitle {
+    margin: 0;
+
+    font-size: 22px;
+    line-height: 1.25;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+
+    color: #202020;
+}
+
+.questionCardCollapseButton {
+    width: 24px;
+    height: 24px;
+    padding: 0;
+    margin-top: 2px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    background: transparent;
+    color: #6c3df4;
+
+    font-size: 24px;
+    line-height: 1;
+    font-weight: 500;
+    cursor: pointer;
+
+    transition: transform 0.2s ease;
+}
+
+.questionCardCollapseButtonOpen {
+    transform: rotate(180deg);
+}
+
+.questionCardTags {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 24px;
+}
+
+.questionCardCode {
+    position: relative;
+    height: 354px;
+    margin: 0 0 24px;
+    padding: 44px 28px 24px 28px;
+    box-sizing: border-box;
+    overflow: hidden;
+    background: #071321;
+    border-radius: 16px;
+    color: #b6c4ef;
+
+    font-family:
+            "Fira Code",
+            "JetBrains Mono",
+            Consolas,
+            monospace;
+    font-size: 14px;
+    line-height: 1.45;
+    font-style: italic;
+    white-space: pre;
+}
+
+.questionCardCode::before {
+    content: "";
+    position: absolute;
+    top: 15px;
+    left: 27px;
+    width: 12px;
+    height: 12px;
+
+    border-radius: 50%;
+    background: #ff5f57;
+
+    box-shadow:
+            20px 0 0 #febc2e,
+            40px 0 0 #28c840;
+}
+
+.questionCardCode::after {
+    content: "";
+    position: absolute;
+    inset: 0 auto 0 0;
+    width: 15px;
+    background: #111849;
+    border-radius: 16px 0 0 16px;
+}
+
+.questionCardCode code {
+    position: relative;
+    z-index: 1;
+    display: block;
+}
+
+.questionCardText {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.42;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    color: gray;
+}
+
+.questionCardText p {
+    margin: 0 0 12px;
+}
+
+.questionCardText p:last-child {
+    margin-bottom: 0;
+}
+
+.questionCardText h2,
+.questionCardText h3 {
+    margin: 20px 0 12px;
+
+    font-size: 18px;
+    line-height: 1.3;
+    font-weight: 600;
+
+    color: #202020;
+}
+
+.questionCardText ul,
+.questionCardText ol {
+    margin: 0 0 12px;
+    padding-left: 24px;
+}
+
+.questionCardText li {
+    margin-bottom: 8px;
+}
+
+.questionCardText li:last-child {
+    margin-bottom: 0;
+}
+
+.questionCardText strong {
+    font-weight: 700;
+    color: #202020;
+}
+
+.questionCardText pre {
+    margin: 16px 0;
+    padding: 20px;
+    overflow-x: auto;
+
+    border-radius: 12px;
+    background: #071321;
+
+    color: #b8c0d4;
+}
+
+.questionCardText pre code {
+    padding: 0;
+    border-radius: 0;
+    background: transparent;
+
+    color: inherit;
+    white-space: pre;
+
+    font-family:
+            "Fira Code",
+            "JetBrains Mono",
+            Consolas,
+            monospace;
+    font-size: 14px;
+    line-height: 1.45;
+}
+
+.questionCardText code {
+    padding: 2px 6px;
+    border-radius: 8px;
+
+    background: linear-gradient(180deg, #ffffff 0%, #e8daff 100%);
+
+    color: #2b2b2b;
+
+    font-family:
+            "Fira Code",
+            "JetBrains Mono",
+            Consolas,
+            monospace;
+    font-size: 14px;
+}
+
+.questionCardText p:has(> code:only-child) {
+    margin: 16px 0;
+    padding: 20px;
+    overflow-x: auto;
+
+    border-radius: 12px;
+    background: #071321;
+}
+
+.questionCardText p:has(> code:only-child) code {
+    display: block;
+    padding: 0;
+    border-radius: 0;
+    background: transparent;
+
+    color: #b8c0d4;
+    white-space: pre-wrap;
+}
+
+.questionCardText a {
+    color: #6c3df4;
+    text-decoration: underline;
+}
+
+.questionCardText img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+.questionCardText pre,
+.questionCardText [class*="ql-syntax"] {
+    margin: 16px 0 !important;
+    padding: 20px !important;
+    overflow-x: auto;
+
+    border-radius: 12px !important;
+    background: #071321 !important;
+
+    color: #b8c0d4 !important;
+    white-space: pre-wrap;
+
+    font-family:
+            "Fira Code",
+            "JetBrains Mono",
+            Consolas,
+            monospace;
+    font-size: 14px;
+    line-height: 1.45;
+}
+
+.questionCardText pre *,
+.questionCardText pre code,
+.questionCardText [class*="ql-syntax"] *,
+.questionCardText [class*="ql-syntax"] code {
+    padding: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    color: inherit !important;
+}

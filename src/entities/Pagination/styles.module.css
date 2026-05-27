@@ -1,0 +1,88 @@
+.pagination {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.arrow {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: transparent;
+    border: 2px solid #6c3df4;
+    color: #6c3df4;
+    cursor: pointer;
+
+    flex-shrink: 0;
+    transition: background 0.15s ease, color 0.15s ease;
+}
+
+.arrow:hover:not(:disabled) {
+    background: #dccfff;
+    color: #ffffff;
+}
+
+.arrow:disabled {
+    border-color: #d0d0d0;
+    color: #d0d0d0;
+    cursor: default;
+}
+
+.list {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+
+.pageNumber {
+    box-sizing: border-box;
+    min-width: 24px;
+    height: 28px;
+    padding: 0 6px;
+    border-radius: 8px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: transparent;
+    border: none;
+    cursor: pointer;
+
+    font-size: 16px;
+    font-weight: 500;
+    color: #2b2b2b;
+
+    transition: background 0.15s ease, color 0.15s ease;
+}
+
+.pageNumber:hover:not(:disabled) {
+    background: #f0ebff;
+    color: #6c3df4;
+}
+
+.pageNumber.active {
+    background: #6c3df4;
+    color: #ffffff;
+    cursor: default;
+    border-radius: 10px;
+}
+
+.dots {
+    min-width: 36px;
+    height: 36px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 16px;
+    color: #a0a0a0;
+    letter-spacing: 1px;
+    user-select: none;
+}

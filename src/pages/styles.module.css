@@ -1,0 +1,105 @@
+.main {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    width: 100%;
+    max-width: 1220px;
+    margin: 0 auto 130px;
+    padding: 0 24px;
+    box-sizing: border-box;
+}
+
+.questionsColumn {
+    flex: 1;
+    min-width: 0;
+}
+
+.filtersDesktop {
+    flex: 0 0 392px;
+    width: 392px;
+}
+
+.filtersDrawer {
+    display: none;
+}
+
+@media (max-width: 1024px) {
+    .main {
+        flex-direction: column;
+        gap: 0;
+        margin-bottom: 80px;
+        padding: 0 16px;
+    }
+
+    .filtersDesktop {
+        display: none;
+    }
+
+    .filtersDrawer {
+        display: flex;
+        flex-direction: column;
+        position: fixed;
+        top: 64px;
+        right: 0;
+        z-index: 50;
+        width: min(392px, 100%);
+        max-width: 100%;
+        height: calc(100dvh - 64px);
+        box-sizing: border-box;
+        background: #ffffff;
+        box-shadow: -8px 0 32px rgba(24, 0, 62, 0.12);
+        transform: translateX(100%);
+        transition: transform 0.25s ease;
+    }
+
+    .filtersDrawerOpen {
+        transform: translateX(0);
+    }
+
+    .filtersDrawerHeader {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        padding: 12px 16px 0;
+    }
+
+    .filtersCloseButton {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        padding: 0;
+        border: none;
+        border-radius: 50%;
+        background: transparent;
+        color: #e53935;
+        cursor: pointer;
+    }
+
+    .filtersCloseButton img {
+        display: block;
+        width: 20px;
+        height: 20px;
+    }
+
+    .filtersDrawerBody {
+        flex: 1;
+        min-height: 0;
+        overflow-y: auto;
+        padding: 8px 16px 24px;
+    }
+}
+
+@media (max-width: 640px) {
+    .main {
+        padding: 0 12px;
+    }
+
+    .filtersDrawer {
+        top: 0;
+        width: 100%;
+        height: 100dvh;
+    }
+}
